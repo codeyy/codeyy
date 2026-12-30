@@ -4,7 +4,7 @@
 
 ### Backend & Systems Engineer
 
-**Concurrent servers · Security-first APIs · Applied cryptography**
+![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=70C3B6&center=true&vCenter=true&width=720&lines=Concurrent+servers+on+Linux+epoll;Security-first+APIs+in+Python;Applied+cryptography%2C+done+properly)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-codeyy.github.io-0b192e?style=for-the-badge&logo=githubpages&logoColor=70C3B6)](https://codeyy.github.io)
 
