@@ -20,6 +20,10 @@ I build software where performance and security are the product, not an aftertho
 
 ![Top languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=codeyy&layout=compact&langs_count=10&theme=nightowl)
 
+![Contribution streak](https://streak-stats.demolab.com/?user=codeyy&theme=nightowl&hide_border=true)
+
+![Activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=codeyy&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity)
+
 </div>
 
 ## 🚀 Selected Work
