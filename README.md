@@ -16,11 +16,25 @@ I build software where performance and security are the product, not an aftertho
 
 <div align="center">
 
+<div align="left">
+
+
 ![codeyy's GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=codeyy&show_icons=true&theme=nightowl&count_private=true&include_all_commits=true&hide_border=true&bg_color=0b192e&title_color=70C3B6&icon_color=70C3B6&text_color=d6deeb&ring_color=70C3B6&custom_title=Agam%27s%20GitHub%20Stats)
 
+</div>
+
+<div align="right">
+  
 ![Top languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=codeyy&layout=donut&langs_count=8&theme=nightowl&hide_border=true&bg_color=0b192e&title_color=70C3B6&text_color=d6deeb&custom_title=Most%20Used%20Languages)
 
+</div>
+
+<div align="left">
+
 ![Contribution streak](https://streak-stats.demolab.com/?user=codeyy&theme=nightowl&hide_border=true)
+
+</div>
+
 
 ![Activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=codeyy&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity)
 
