@@ -47,7 +47,7 @@ I build software where performance and security are the product, not an aftertho
 
 <table>
 <tr>
-<td valign="top"><a href="https://github.com/codeyy/chat-server-v2"><img width="272" alt="NexusForge — concurrent C++ chat server" src="https://raw.githubusercontent.com/codeyy/codeyy/main/assets/chat-server-v2.svg" /></a></td>
+<td valign="top"><a href="https://github.com/codeyy/chat-server-v2"><img width="272" alt="NexForge — concurrent C++ chat server" src="https://raw.githubusercontent.com/codeyy/codeyy/main/assets/chat-server-v2.svg" /></a></td>
 <td valign="top"><a href="https://github.com/codeyy/Password-Manager-PRO"><img width="272" alt="Password Manager Pro — security-first password vault" src="https://raw.githubusercontent.com/codeyy/codeyy/main/assets/password-manager-pro.svg" /></a></td>
 <td valign="top"><a href="https://github.com/codeyy/GitHub_Profile_Evaluator"><img width="272" alt="GitHub Profile Evaluator — hiring-signal profile scoring" src="https://raw.githubusercontent.com/codeyy/codeyy/main/assets/github-profile-evaluator.svg" /></a></td>
 </tr>
