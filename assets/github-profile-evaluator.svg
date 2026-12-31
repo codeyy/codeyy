@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+<rect width="400" height="220" rx="14" fill="#0b192e"/>
+<rect width="400" height="4" fill="#70C3B6"/>
+<circle cx="356" cy="42" r="26" fill="none" stroke="#70C3B6" stroke-width="2" opacity="0.55"/>
+<circle cx="356" cy="42" r="15" fill="none" stroke="#70C3B6" stroke-width="1.5" opacity="0.35"/>
+<text x="28" y="52" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#d6deeb">GitHub Profile Evaluator</text>
+<text x="28" y="82" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#70C3B6">Hiring-signal profile scoring</text>
+<text x="28" y="118" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#9fb3c8">Scores GitHub profiles on execution,</text>
+<text x="28" y="140" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#9fb3c8">consistency, communication, growth.</text>
+<text x="28" y="188" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5" fill="#70C3B6">Python · GitHub API</text>
+</svg>
