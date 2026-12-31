@@ -45,11 +45,13 @@ I build software where performance and security are the product, not an aftertho
 
 ## 🚀 Selected Work
 
-| Project | What it proves |
-|---|---|
-| **[chat-server-v2](https://github.com/codeyy/chat-server-v2)** | Concurrent C++ chat server on Linux `epoll` with end-to-end encryption and a Python terminal UI — systems programming, not framework glue. |
-| **[Password-Manager-PRO](https://github.com/codeyy/Password-Manager-PRO)** | Full-stack FastAPI password manager. PBKDF2-HMAC at 600,000 iterations with per-user salts, AES (Fernet) encryption at rest, Dockerised with a live demo. |
-| **[GitHub_Profile_Evaluator](https://github.com/codeyy/GitHub_Profile_Evaluator)** | Scores GitHub profiles on hiring-focused signals — execution, consistency, communication, growth. |
+<table>
+<tr>
+<td valign="top"><a href="https://github.com/codeyy/chat-server-v2"><img width="272" alt="NexusForge — concurrent C++ chat server" src="https://raw.githubusercontent.com/codeyy/codeyy/main/assets/chat-server-v2.svg" /></a></td>
+<td valign="top"><a href="https://github.com/codeyy/Password-Manager-PRO"><img width="272" alt="Password Manager Pro — security-first password vault" src="https://raw.githubusercontent.com/codeyy/codeyy/main/assets/password-manager-pro.svg" /></a></td>
+<td valign="top"><a href="https://github.com/codeyy/GitHub_Profile_Evaluator"><img width="272" alt="GitHub Profile Evaluator — hiring-signal profile scoring" src="https://raw.githubusercontent.com/codeyy/codeyy/main/assets/github-profile-evaluator.svg" /></a></td>
+</tr>
+</table>
 
 ## 🛠️ Stack
 
